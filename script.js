@@ -317,7 +317,7 @@ function setupMagicButton() {
                 // Mensaje especial con modal personalizado
                 setTimeout(() => {
                     showCustomModal(
-                        '💛 ¡Eres mi everything, Mafer! 💛',
+                        '💛 ¡Eres mi everything, ! 💛',
                         '¡Cada día contigo es como estar en un jardín lleno de flores amarillas!'
                     );
                 }, 1000);
@@ -351,11 +351,11 @@ function addAmbientSounds() {
 // Función para agregar mensajes aleatorios
 function addRandomMessages() {
     const messages = [
-        "💛 Eres mi sol, Mafer 💛",
-        "🌻 Mi amor eterno, Mafer 🌻",
-        "✨ Luz de mi vida, Mafer ✨",
-        "🌼 Mi flor favorita, Mafer 🌼",
-        "💫 Mi estrella, Mafer 💫"
+        "💛 Eres mi sol,  💛",
+        "🌻 Mi amor eterno,  🌻",
+        "✨ Luz de mi vida,  ✨",
+        "🌼 Mi flor favorita,  🌼",
+        "💫 Mi estrella,  💫"
     ];
     
     setInterval(() => {
@@ -426,7 +426,7 @@ function specialDateEffect() {
             createPetalRain();
             setTimeout(() => {
                 showCustomModal(
-                    '🌻 ¡Feliz 21 de Septiembre, Mafer! 🌻',
+                    '🌻 ¡Feliz 21 de Septiembre, ! 🌻',
                     'Este día es especial porque es para ti, mi amor. Eres mi flor amarilla favorita 💛'
                 );
             }, 2000);
